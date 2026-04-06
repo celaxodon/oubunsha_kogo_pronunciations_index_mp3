@@ -3,7 +3,8 @@
         "name": "旺文社全訳古語辞典",
         "year": 2025,
         "version": 2,
-        "media_dir": "media"
+        "media_dir": "media",
+        "media_dir_abs": "https://raw.githubusercontent.com/celaxodon/oubunsha_kogo_pronunciations_index_mp3/main/media"
     },
     "headwords": {
         "あ": [
